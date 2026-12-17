@@ -245,17 +245,12 @@ export default function WorkSection() {
       id="work"
       ref={root}
       className="relative z-20 overflow-hidden rounded-t-[32px] bg-moss text-bone md:rounded-t-[56px]"
+      style={{ backgroundImage: "var(--olive-glow)" }}
     >
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-0"
-        style={{ background: "var(--olive-glow)", opacity: 0.45 }}
-      />
-
       {/* Desktop: pinned horizontal gallery */}
       <div className="sw-pin relative hidden h-[100svh] md:block">
         <div className="sw-track flex h-full items-center gap-[4.5vw] pl-10 pr-[6vw] will-change-transform lg:pl-14">
-          <div className="w-[30vw] shrink-0">
+          <div className="sw-head w-[30vw] shrink-0">
             <p className="sw-hfade label mb-6 text-bone/60">Selected work — {count}</p>
             <h2 className="text-[5.6vw] leading-[0.98] tracking-[-0.04em]">
               <span className="mask-line">
