@@ -1,0 +1,437 @@
+{
+ "home": {
+  "hero": {
+   "eyebrow": "Merakk Studios · Est. 2024 · Agra",
+   "title": "Space, shaped",
+   "titleItalic": "by purpose.",
+   "intro": "Architecture, interiors and landscape — designed and built under one roof.",
+   "cue": "Scroll to step in"
+  },
+  "services": {
+   "eyebrow": "Services",
+   "title": "One studio,",
+   "titleItalic": "every stage.",
+   "intro": "Architecture, interiors and landscape — and the planning, building and finishing in between. One team from the first site visit to the day you move in.",
+   "closing": "Not sure which you need?",
+   "closingItalic": "Start with a conversation.",
+   "allLink": "All services in detail",
+   "button": "Book a consultation"
+  },
+  "process": {
+   "eyebrow": "How we work — Process",
+   "title": "From first visit",
+   "titleItalic": "to front door.",
+   "intro": "Six clear steps, one team from start to finish — you always know what happens next, and when."
+  },
+  "work": {
+   "eyebrow": "Selected work",
+   "titleStart": "Work that",
+   "titleItalic": "speaks",
+   "titleEnd": "for itself.",
+   "intro": "Homes, restaurants, resorts and public parks — designed in Agra, built across India, the US and Africa.",
+   "introPhone": "Homes, restaurants, resorts and parks — across India, the US and Africa.",
+   "scrollHint": "Keep scrolling",
+   "swipeHint": "Swipe",
+   "viewProject": "View project",
+   "closing": "Your project",
+   "closingItalic": "could be next.",
+   "closingText": "Tell us about the plot, the people and the budget — we will take it from there.",
+   "button": "Start a project",
+   "allLink": "All projects"
+  },
+  "story": {},
+  "testimonials": {
+   "eyebrow": "Client words"
+  },
+  "faq": {
+   "eyebrow": "FAQ",
+   "title": "Questions,",
+   "titleItalic": "answered.",
+   "intro": "The things clients usually ask us before we start. Anything else — just ask.",
+   "askTitle": "Still have a question?",
+   "askText": "Talk to the architects directly — we usually reply the same day.",
+   "whatsapp": "WhatsApp",
+   "call": "Call us"
+  }
+ },
+ "services": {
+  "hero": {
+   "eyebrow": "Services",
+   "title": "What we",
+   "titleItalic": "do.",
+   "intro": "Architecture, interiors and landscape — and the planning, building and finishing in between. Take one service, or all of them with one team from the first visit to the keys."
+  },
+  "chapters": {
+   "serviceLabel": "Service",
+   "includedLabel": "What’s included",
+   "goodForLabel": "Good for",
+   "button": "Talk about"
+  },
+  "ways": {
+   "eyebrow": "Ways to work with us",
+   "title": "As much or as little",
+   "titleItalic": "as you need."
+  },
+  "wayOne": {
+   "title": "Design only",
+   "line": "Drawings and 3D you can build from — with your own contractor.",
+   "points": "Concept to working drawings\n3D views and material palette\nSanction drawings\nAnswers to the contractor's questions"
+  },
+  "wayTwo": {
+   "title": "Design + site supervision",
+   "line": "We design, then visit the site at every key stage to keep the work true to the drawings.",
+   "points": "Everything in Design only\nScheduled site visits\nQuality checks at each stage\nSign-off on materials and finishes"
+  },
+  "wayThree": {
+   "title": "Turnkey: design + build",
+   "line": "One contract, one team: design, construction, materials, and the keys at the end.",
+   "points": "Everything in Design + supervision\nConstruction and contractors run by us\nOne budget, one timeline\nWeekly photo updates and handover"
+  },
+  "consult": {
+   "question": "Not sure which you need?",
+   "answer": "Start with a conversation.",
+   "button": "Book a consultation"
+  }
+ },
+ "projects": {
+  "hero": {
+   "eyebrow": "Work",
+   "eyebrowCount": "projects",
+   "titleBefore": "Spaces",
+   "titleAfter": "we’ve",
+   "titleItalic": "shaped.",
+   "intro": "Homes, restaurants, resorts and public parks — designed in Agra, built across India, the US and Africa."
+  },
+  "featured": {
+   "label": "Featured project",
+   "button": "View project"
+  },
+  "index": {
+   "title": "The index",
+   "note": "Every project — by discipline, as a grid or a list",
+   "filterAll": "All",
+   "filterArchitecture": "Architecture",
+   "filterInterior": "Interior",
+   "filterLandscape": "Landscape",
+   "showing": "Showing",
+   "of": "of",
+   "grid": "Grid",
+   "list": "List",
+   "cardCategory": "Category",
+   "cardLocation": "Location",
+   "cardYear": "Year",
+   "cardButton": "View project"
+  },
+  "beforeAfter": {
+   "eyebrow": "Then — now",
+   "title": "Before",
+   "titleItalic": "& after.",
+   "intro": "The same spot, photographed before and after. Drag the line to compare.",
+   "drag": "Drag"
+  },
+  "detail": {
+   "metaLocation": "Location",
+   "metaYear": "Year",
+   "metaCategory": "Category",
+   "metaType": "Type",
+   "ideaLabel": "The idea",
+   "galleryNote": "Every decision is tested against climate, budget and how the space will actually be used.",
+   "detailsTitle": "The details",
+   "walkLabel": "Gallery",
+   "walkTitle": "Through the project.",
+   "viewLabel": "Photo",
+   "nextLabel": "Next project",
+   "nextCursor": "Next"
+  }
+ },
+ "studio": {
+  "hero": {
+   "place": "Merakk Studios — Agra, India",
+   "disciplines": "Architecture · Interior · Landscape",
+   "titleA": "The",
+   "titleB": "studio",
+   "photo1": "/projects/raagini-2.jpg",
+   "photo2": "/projects/mani-2.jpg",
+   "photo3": "/projects/hero-villa.jpg",
+   "photo3Alt": "A Merakk villa at dusk",
+   "photo4": "/projects/veer-1.jpg",
+   "photo5": "/projects/mani-3.jpg",
+   "line": "Built to endure.",
+   "text": "Merakk Studios is a multidisciplinary design studio working across architecture, interior design and landscape architecture, in India and abroad. From the first sketch to the last site visit, design, quality, timelines and budgets stay under one roof."
+  },
+  "statement": {
+   "eyebrow": "What we believe",
+   "text": "Our practice extends beyond aesthetics — buildable design, material intelligence and long-term usability, grounded in real-world conditions.",
+   "photo1": "/projects/gate-45.jpg",
+   "photo2": "/projects/verma-2.jpg",
+   "photo3": "/projects/pavilion.jpg",
+   "photo4": "/projects/johari-villa.jpg",
+   "photo5": "/projects/mani-1.jpg",
+   "photo6": "/projects/raagini-1.jpg"
+  },
+  "disciplines": {
+   "eyebrow": "What we do",
+   "title": "One studio. Three disciplines.",
+   "text": "Under one roof — so the building, the rooms inside it and the garden around it are designed as a single idea.",
+   "linkLabel": "Explore",
+   "d1Name": "Architecture",
+   "d1Text": "Homes, restaurants and resorts — planned, drawn and detailed so they can actually be built, and built well.",
+   "d1Image": "/projects/johari-villa.jpg",
+   "d2Name": "Interior",
+   "d2Text": "Rooms finished to the last joint: material, light, furniture and the way you will live in them every day.",
+   "d2Image": "/projects/raagini-2.jpg",
+   "d3Name": "Landscape",
+   "d3Text": "Gardens, courts and public parks that make a building belong to its site, its climate and its people.",
+   "d3Image": "/projects/mani-2.jpg"
+  },
+  "story": {
+   "eyebrow": "People & process",
+   "title": "A studio built on\nhonesty, accountability\nand precision.",
+   "foundTitle": "2024 Year\nof Foundation",
+   "foundText1": "Founded in Agra by Ar. Karan Lodhi, Ar. Khushboo Rajput and Ar. Avantika Lodhi, bringing more than a decade of practice under one roof.",
+   "foundText2": "From concept design to on-site execution, the studio takes complete responsibility for design intent, quality, timelines and budgets.",
+   "homeButton": "Meet the studio →"
+  },
+  "storyPhotos": {
+   "photo1": "1606857521015-7f9fcf423740",
+   "photo2": "1624066969616-69b0b0301d4d",
+   "photo3": "1560264280-88b68371db39",
+   "photo4": "1598368195835-91e67f80c9d7",
+   "photo5": "1653164488636-7407bec89281",
+   "photo6": "1556761175-4b46a572b786",
+   "photo7": "1581090690925-3898802525e2",
+   "photo8": "1772340163600-ae81082b02df",
+   "photo9": "1504384308090-c894fdcc538d",
+   "photo10": "1649688066810-59a394fc0fef",
+   "photo11": "1633355303026-28d096d08c42",
+   "photo12": "1564069114553-7215e1ff1890",
+   "photo13": "1681949103006-70066fb25dfe",
+   "photo14": "1794209709298-802541a26ed2",
+   "photo15": "1556761175-b413da4baf72",
+   "photo16": "1649688066830-a0cf04d1bc41",
+   "photo17": "1653164579768-ea97833b3b03",
+   "photo18": "1559136555-9303baea8ebd"
+  },
+  "storyNumbers": {
+   "n1": "10+",
+   "n1Label": "Years of\nexperience",
+   "n2": "150+",
+   "n2Label": "Projects\ndelivered",
+   "n3": "100+",
+   "n3Label": "Clients\nserved",
+   "n4": "24+",
+   "n4Label": "Countries\nreached"
+  },
+  "storyValues": {
+   "eyebrow": "Our approach",
+   "center": "Design as a long-term\nresponsibility",
+   "v1": "Honesty",
+   "v2": "Accountability",
+   "v3": "Precision",
+   "v4": "Climate",
+   "v5": "Culture",
+   "v6": "Materiality",
+   "v7": "Buildability",
+   "v8": "Longevity"
+  },
+  "storyPlaces": {
+   "title": "Designing across\nIndia, the US,\nAfrica and Europe.",
+   "place1": "Agra",
+   "place2": "Tanzania",
+   "place3": "France",
+   "place4": "Texas",
+   "place5": "Ohio",
+   "place6": "New Jersey",
+   "place7": "Florida",
+   "place8": "Hyderabad",
+   "place9": "Pune",
+   "place10": "Dubai",
+   "place11": "Hawaii",
+   "place12": "Denver",
+   "button": "Start a project →"
+  },
+  "principles": {
+   "eyebrow": "Why choose us",
+   "title": "How we work with you.",
+   "cardLabel": "Principle",
+   "p1Title": "Uncompromised quality",
+   "p1Text": "Every project is executed with rigorous attention to detail, materials and long-term performance standards.",
+   "p1Image": "/projects/gate-45.jpg",
+   "p2Title": "Timely delivery",
+   "p2Text": "A streamlined process with clear timelines, so every project is delivered efficiently without compromising quality.",
+   "p2Image": "/projects/verma-1.jpg",
+   "p3Title": "Timeless design",
+   "p3Text": "Buildings that stay relevant, appealing and functional across generations — beyond passing trends and fads.",
+   "p3Image": "/projects/pavilion.jpg",
+   "p4Title": "Ownership mindset",
+   "p4Text": "Each project is approached with the same accountability, care and responsibility as if it were our own.",
+   "p4Image": "/projects/mani-1.jpg"
+  },
+  "founders": {
+   "eyebrow": "Meet our founders — Est. 2024",
+   "titleA": "Three architects.",
+   "titleB": "One practice.",
+   "firstRole": "Founder",
+   "otherRole": "Co-Founder",
+   "signature": "Ar. · Merakk Studios",
+   "stamp": "MERAKK · STUDIOS · EST. 2024 · "
+  },
+  "testimonials": {
+   "title": "In their words"
+  }
+ },
+ "contact": {
+  "intro": {
+   "label": "Contact",
+   "title": "Say hello."
+  },
+  "details": {
+   "photo": "/projects/gate-45.jpg",
+   "photoAlt": "Gate design by Merakk Studios",
+   "studio": "Studio",
+   "maps": "View on Google Maps →",
+   "hours": "Hours",
+   "call": "Call"
+  },
+  "form": {
+   "interested": "I’m interested in",
+   "name": "Your name",
+   "namePlaceholder": "Full name",
+   "email": "Email",
+   "emailPlaceholder": "you@example.com",
+   "phone": "Phone",
+   "phonePlaceholder": "+91",
+   "location": "Project location",
+   "locationPlaceholder": "City, country",
+   "scope": "Scope",
+   "message": "Tell us about the project",
+   "messagePlaceholder": "Site, size, timeline and what you have in mind…",
+   "send": "Send",
+   "sending": "Sending…"
+  },
+  "thanks": {
+   "title": "Thank you.",
+   "text": "We read every note ourselves and will reply within two working days."
+  },
+  "errors": {
+   "invalid": "Please check your name, email and phone number.",
+   "busy": "We have already received a few messages from you — we'll be in touch soon.",
+   "failed": "Something went wrong sending that. Please try again, or call or email us."
+  }
+ },
+ "site": {
+  "loader": {
+   "sheet": "A-101 · Villa, axonometric",
+   "stage1": "Setting out",
+   "stage2": "Drawing the plan",
+   "stage3": "Plinth",
+   "stage4": "Ground floor",
+   "stage5": "Slab & cantilever",
+   "stage6": "Roof",
+   "stage7": "Glazing",
+   "stage8": "Complete",
+   "callout1": "RCC PLINTH +0.60",
+   "callout2": "CANTILEVER 2.40 M",
+   "callout3": "TEAK LOUVERS",
+   "width": "16.80 M",
+   "height": "7.80 M",
+   "stamp": "Approved",
+   "stampLine": "Merakk Studios · 2026",
+   "disciplines": "Architecture · Interior · Landscape",
+   "established": "Est. 2024 · Agra",
+   "projectLabel": "Project",
+   "project": "Merakk villa",
+   "drawingLabel": "Drawing",
+   "drawing": "A-101",
+   "scaleLabel": "Scale",
+   "scale": "1 : 100",
+   "dateLabel": "Date",
+   "date": "2026"
+  },
+  "ticker": {
+   "items": "Now taking projects for 2027\nFirst consultation is free — call or WhatsApp us\nArchitecture · Interior · Landscape, under one roof\nDesigned in Agra, built across India, the US and Africa\nSite visits across India"
+  },
+  "menu": {
+   "button": "Start a project",
+   "open": "Menu",
+   "close": "Close"
+  },
+  "menuPages": {
+   "homeName": "Home",
+   "homePhoto": "/hero/poster-d.webp",
+   "homeNote": "The studio, the film and our work at a glance",
+   "servicesName": "Services",
+   "servicesPhoto": "",
+   "servicesNote": "Architecture, interiors, landscape and more",
+   "projectsName": "Projects",
+   "projectsPhoto": "",
+   "projectsNote": "{count} projects across India, the US and Africa",
+   "studioName": "Studio",
+   "studioPhoto": "/projects/studio-day.jpg",
+   "studioNote": "The people and the way we work",
+   "contactName": "Contact",
+   "contactPhoto": "/projects/gate-45.jpg",
+   "contactNote": "Start a project, or just ask a question",
+   "here": "You are here"
+  },
+  "menuContact": {
+   "studio": "Studio",
+   "write": "Write or call",
+   "follow": "Follow"
+  },
+  "footerBanner": {
+   "words": "Let’s build something quiet"
+  },
+  "footerTop": {
+   "disciplines": "Architecture · Interior · Landscape"
+  },
+  "footerCta": {
+   "label": "Have a site in mind?",
+   "title": "Let’s draw your next space.",
+   "button": "Start a project"
+  },
+  "footerColumns": {
+   "studio": "Studio",
+   "write": "Get in touch",
+   "whatsapp": "WhatsApp →",
+   "hours": "Hours",
+   "pages": "Pages",
+   "follow": "Follow"
+  },
+  "footerBottom": {
+   "copyright": "© Merakk Studios 2026",
+   "top": "Back to top ↑"
+  },
+  "whatsapp": {
+   "label": "Chat on WhatsApp",
+   "bubble": "Have a project in mind? Ask us here.",
+   "message": "Hello Merakk Studios, I found you through your website and would like to talk about a project."
+  },
+  "enquire": {
+   "button": "Enquire us",
+   "title": "Tell us about your project",
+   "stepWord": "Step",
+   "ofWord": "of",
+   "step1": "What is the property?",
+   "properties": "Independent house / villa\nApartment / flat\nPlot — new build\nOffice / shop\nRestaurant / hotel\nFarmhouse / other",
+   "step2": "What do you need?",
+   "locationLabel": "City or area (optional)",
+   "locationPlaceholder": "e.g. Kamla Nagar, Agra",
+   "step3": "Where can we reach you?",
+   "nameLabel": "Your name",
+   "namePlaceholder": "Full name",
+   "phoneLabel": "Mobile number",
+   "phonePlaceholder": "98765 43210",
+   "next": "Next",
+   "back": "Back",
+   "send": "Send enquiry",
+   "sending": "Sending…",
+   "thanksTitle": "Thank you.",
+   "thanksText": "We have your details and will call you within a day to talk it through.",
+   "close": "Close",
+   "errorName": "Please write your name.",
+   "errorPhone": "Please give a 10-digit mobile number.",
+   "errorFailed": "That did not go through. Please try again, or message us on WhatsApp."
+  }
+ }
+}
