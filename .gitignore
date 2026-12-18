@@ -6,3 +6,6 @@ out
 *.tsbuildinfo
 next-env.d.ts
 .DS_Store
+
+# Internal commercial documents — never publish
+docs/PROPOSAL.md
