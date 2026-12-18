@@ -9,3 +9,5 @@ next-env.d.ts
 
 # Internal commercial documents — never publish
 docs/PROPOSAL.md
+docs/PROPOSAL.html
+docs/Website-Proposal.pdf
